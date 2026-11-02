@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "vanillaenhanced",
+  "version": "${version}",
+  "name": "VanillaEnhanced",
+  "description": "Exploration quality-of-life improvements.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.vanillaenhanced.VanillaEnhanced"
+    ]
+  },
+  "mixins": [
+    "vanillaenhanced.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

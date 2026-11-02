@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:copper_hoe",
+    "minecraft:copper_ingot"
+  ],
+  "result": {
+    "id": "vanillaenhanced:copper_hoe",
+    "count": 1
+  }
+}

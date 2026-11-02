@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:copper_pickaxe",
+    "minecraft:copper_ingot"
+  ],
+  "result": {
+    "id": "vanillaenhanced:copper_pickaxe",
+    "count": 1
+  }
+}
