@@ -21,5 +21,8 @@
   "tooltip.vanillaenhanced.scouts_compass": "Use to find the nearest hostile monster within 32 blocks.",
   "tooltip.vanillaenhanced.underwater": "Mines 50% faster when your eyes are underwater.",
   "item.vanillaenhanced.building_wand": "Building Wand",
-  "tooltip.vanillaenhanced.building_wand": "Use in air to choose; use on flat ground to build."
+  "tooltip.vanillaenhanced.building_wand": "Use in air to choose; use on flat ground to build.",
+  "message.vanillaenhanced.found_vertical": "%s found %s blocks %s (%s)",
+  "direction.vanillaenhanced.above": "above you",
+  "direction.vanillaenhanced.below": "below you"
 }
